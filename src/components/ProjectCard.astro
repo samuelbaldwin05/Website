@@ -38,7 +38,7 @@ const number = String(index + 1).padStart(2, "0");
 
   <div class="project-links">
     {github && (
-      <a href={github} target="_blank" rel="noopener noreferrer" class="project-link">
+      <a href={github} target="_blank" rel="noopener noreferrer" class="project-link" data-ph-project={title} data-ph-link-type="github">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 2a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47 0-.23-.01-.84-.01-1.64-2.45.45-2.96-1.18-2.96-1.18-.45-1.15-1.1-1.46-1.1-1.46-.9-.61.07-.6.07-.6 1 .07 1.53 1.04 1.53 1.04.89 1.54 2.34 1.1 2.91.84.09-.66.35-1.1.63-1.35-1.96-.23-4.02-.98-4.02-4.37 0-.97.35-1.76.93-2.38-.09-.23-.4-1.16.09-2.41 0 0 .74-.24 2.43.91a8.3 8.3 0 0 1 4.42 0c1.69-1.15 2.43-.91 2.43-.91.49 1.25.18 2.18.09 2.41.58.62.93 1.41.93 2.38 0 3.4-2.06 4.13-4.02 4.35.36.31.68.92.68 1.86 0 1.35-.01 2.44-.01 2.77 0 .26.18.57.68.47A9.75 9.75 0 0 0 12 2z"/>
         </svg>
@@ -51,6 +51,8 @@ const number = String(index + 1).padStart(2, "0");
         target="_blank"
         rel="noopener noreferrer"
         class="project-link project-link-primary"
+        data-ph-project={title}
+        data-ph-link-type="live"
       >
         <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 10 L10 4 M5 4h5v5"/>

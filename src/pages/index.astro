@@ -90,10 +90,10 @@ const lightboxImageData = galleryItems.map((g) => ({
           <p>
             I was a teaching assistant for Database Design (CS3200) with Professor Mark Fontenot at Khoury College,
             and did research with the SHAC Lab (<a href="http://peellelab.org/" target="_blank" rel="noopener noreferrer">peellelab.org</a>),
-            directed by Jonathan Peelle. Feel free to reach out on <a href="https://www.linkedin.com/in/baldwinsamuel/" target="_blank" rel="noopener noreferrer">LinkedIn</a> or by <a href="mailto:baldwin.sam@northeastern.edu">emailing me directly</a>!
+            directed by Jonathan Peelle. Feel free to reach out on <a href="https://www.linkedin.com/in/baldwinsamuel/" target="_blank" rel="noopener noreferrer" data-ph-contact="linkedin" data-ph-location="bio">LinkedIn</a> or by <a href="mailto:baldwin.sam@northeastern.edu" data-ph-contact="email" data-ph-location="bio">emailing me directly</a>!
           </p>
 
-          <a class="home-cta" href="#projects" data-nav="projects">
+          <a class="home-cta" href="#projects" data-nav="projects" data-ph-cta="view_projects">
             View projects
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M2 7h10M8 3l4 4-4 4"/>
@@ -120,19 +120,19 @@ const lightboxImageData = galleryItems.map((g) => ({
           </div>
           <div class="home-location">Boston, MA</div>
           <div class="home-socials">
-            <a href="mailto:baldwin.sam@northeastern.edu" class="home-social-link" aria-label="Email Sam Baldwin">
+            <a href="mailto:baldwin.sam@northeastern.edu" class="home-social-link" aria-label="Email Sam Baldwin" data-ph-contact="email" data-ph-location="socials">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" role="img" focusable="false">
                 <title>Email Sam Baldwin</title>
                 <path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 2.25V18h16V7.25l-7.37 5.16a2 2 0 0 1-2.26 0zM5.2 6.5 12 11.34 18.8 6.5z"/>
               </svg>
             </a>
-            <a href="https://www.linkedin.com/in/baldwinsamuel/" target="_blank" rel="noopener noreferrer" class="home-social-link" aria-label="Sam Baldwin's LinkedIn profile">
+            <a href="https://www.linkedin.com/in/baldwinsamuel/" target="_blank" rel="noopener noreferrer" class="home-social-link" aria-label="Sam Baldwin's LinkedIn profile" data-ph-contact="linkedin" data-ph-location="socials">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" role="img" focusable="false">
                 <title>LinkedIn profile</title>
                 <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
               </svg>
             </a>
-            <a href="https://github.com/samuelbaldwin05" target="_blank" rel="noopener noreferrer" class="home-social-link" aria-label="Sam Baldwin's GitHub profile">
+            <a href="https://github.com/samuelbaldwin05" target="_blank" rel="noopener noreferrer" class="home-social-link" aria-label="Sam Baldwin's GitHub profile" data-ph-contact="github" data-ph-location="socials">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" role="img" focusable="false">
                 <title>GitHub profile</title>
                 <path d="M12 2a9.75 9.75 0 0 0-3.08 19c.49.09.67-.21.67-.47 0-.23-.01-.84-.01-1.64-2.45.45-2.96-1.18-2.96-1.18-.45-1.15-1.1-1.46-1.1-1.46-.9-.61.07-.6.07-.6 1 .07 1.53 1.04 1.53 1.04.89 1.54 2.34 1.1 2.91.84.09-.66.35-1.1.63-1.35-1.96-.23-4.02-.98-4.02-4.37 0-.97.35-1.76.93-2.38-.09-.23-.4-1.16.09-2.41 0 0 .74-.24 2.43.91a8.3 8.3 0 0 1 4.42 0c1.69-1.15 2.43-.91 2.43-.91.49 1.25.18 2.18.09 2.41.58.62.93 1.41.93 2.38 0 3.4-2.06 4.13-4.02 4.35.36.31.68.92.68 1.86 0 1.35-.01 2.44-.01 2.77 0 .26.18.57.68.47A9.75 9.75 0 0 0 12 2z"/>
@@ -259,6 +259,7 @@ const lightboxImageData = galleryItems.map((g) => ({
       <div class="grid gap-6 sm:grid-cols-2">
         <a
           href="https://quoridor.sambaldwin.dev"
+          data-ph-game="quoridor"
           target="_blank"
           rel="noopener noreferrer"
           class="block border border-neutral-200 bg-neutral-50 transition-colors hover:border-accent-400 hover:bg-accent-50 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2"
@@ -279,6 +280,7 @@ const lightboxImageData = galleryItems.map((g) => ({
         </a>
         <a
           href="https://minigolf.sambaldwin.dev"
+          data-ph-game="minigolf"
           target="_blank"
           rel="noopener noreferrer"
           class="block border border-neutral-200 bg-neutral-50 transition-colors hover:border-accent-400 hover:bg-accent-50 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2"
@@ -323,6 +325,29 @@ const lightboxImageData = galleryItems.map((g) => ({
         });
       }
 
+      // Delegated click tracking for outbound / contact / CTA links.
+      document.addEventListener("click", (e) => {
+        const ph = window.posthog;
+        if (!ph || !(e.target instanceof Element)) return;
+        const el = e.target.closest("[data-ph-project], [data-ph-game], [data-ph-contact], [data-ph-cta]");
+        if (!el) return;
+        if (el.dataset.phProject) {
+          ph.capture("project_link_clicked", {
+            project_title: el.dataset.phProject,
+            link_type: el.dataset.phLinkType,
+          });
+        } else if (el.dataset.phGame) {
+          ph.capture("game_link_clicked", { game: el.dataset.phGame });
+        } else if (el.dataset.phContact) {
+          ph.capture("contact_link_clicked", {
+            platform: el.dataset.phContact,
+            location: el.dataset.phLocation,
+          });
+        } else if (el.dataset.phCta === "view_projects") {
+          ph.capture("view_projects_cta_clicked");
+        }
+      });
+
       function showSection(id) {
         sections.forEach((section) => {
           section.classList.add("hidden");
@@ -343,6 +368,8 @@ const lightboxImageData = galleryItems.map((g) => ({
               iframe.title = "Sam Baldwin Resume (PDF)";
               iframe.className = "resume-pdf-iframe w-full flex-1 min-h-0 border-0";
               target.appendChild(iframe);
+              window.posthog?.capture("resume_opened");
+              window.posthog?.logger?.info("resume pdf viewer created", { section: id });
             }
           }
           // Re-trigger fade-up animations on section enter
@@ -367,6 +394,7 @@ const lightboxImageData = galleryItems.map((g) => ({
             document.documentElement.style.overflow = "";
           }
           trackPageview(id);
+          window.posthog?.logger?.info("section viewed", { section: id });
         }
       }
 
@@ -410,6 +438,10 @@ const lightboxImageData = galleryItems.map((g) => ({
       function open(index) {
         if (!imageData[index]) return;
         show(index);
+        window.posthog?.capture("gallery_image_opened", {
+          image_title: imageData[index].title,
+          image_index: index,
+        });
         lightbox.classList.remove("hidden");
         lightbox.classList.add("flex");
         lightbox.setAttribute("aria-hidden", "false");
