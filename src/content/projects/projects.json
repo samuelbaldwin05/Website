@@ -18,7 +18,7 @@
   },
   {
     "title": "Quoridor",
-    "description": "Full implementation of the board game Quoridor with online multiplayer over WebSockets, accounts, Elo ratings, leaderboards, puzzles, and a ladder of bots to play against. React and FastAPI, running on Azure Container Apps with Supabase for auth and Postgres, shipped through GitHub Actions with per-PR preview environments and auto-applied migrations. The strongest opponents run the C++ MCTS engine listed further down, compiled into a Python wheel in the backend image.",
+    "description": "Full implementation of the board game Quoridor with online multiplayer over WebSockets, accounts, Elo ratings, leaderboards, puzzles, and a ladder of bots (including a PyTorch PPO bot) to play against, with 50+ users and 500+ games played. React and FastAPI, running on Azure Container Apps with Supabase for auth and Postgres, shipped through GitHub Actions with per-PR preview environments and auto-applied migrations. The strongest opponents run the C++ MCTS engine listed further down, compiled into a Python wheel in the backend image.",
     "tags": ["TypeScript", "Python", "C++", "Azure", "Supabase"],
     "github": "https://github.com/samuelbaldwin05/Quoridor",
     "link": { "name": "Play", "url": "https://quoridor.sambaldwin.dev/" }
@@ -37,7 +37,7 @@
   },
   {
     "title": "Quoridor MCTS Engine",
-    "description": "C++20 Quoridor engine and Monte Carlo tree search bot with no external dependencies. Uses UCB1 and PUCT selection, heuristic-guided rollouts, root parallelization across threads, and action pruning that cuts Quoridor's ~130 move branching factor down to 15-25. Wins about 90% of games against a strong Dijkstra-based heuristic bot at a two second budget, measured with an Elo and SPRT evaluation harness. Also builds to WebAssembly.",
+    "description": "C++20 Quoridor engine and Monte Carlo tree search bot with no external dependencies. Uses UCB1 and PUCT selection, heuristic-guided rollouts, root parallelization across threads, and action pruning that cuts Quoridor's ~130 move branching factor down to 15-25. Wins about 90% of games against a strong Dijkstra-based heuristic bot at a two second budget, measured with an Elo and SPRT evaluation harness that validated each optimization across 44,900 games. Also builds to WebAssembly.",
     "tags": ["C++", "Game AI", "Algorithms", "WebAssembly"],
     "github": "https://github.com/samuelbaldwin05/QuoridorMCTS"
   },
